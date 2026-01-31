@@ -1,0 +1,121 @@
+body {
+    background-color: beige;
+   
+}
+
+.maybe {
+    text-align: center;
+}
+
+.say {
+    color: beige;
+}
+
+.may {
+    text-align: center;
+    font-family: impact, fantasy;
+    list-style:none;
+    padding: 0;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.may li {
+    margin: 10px 0;
+    color: #2c3e50;
+    transition: transform 0.3 ease;
+}
+
+.may li:hover {
+     transform: scale(1.05);
+     color: #27ae60;
+}
+
+.may li:active {
+    transform: scale(1)
+}
+
+.disk {
+    font-family: 'Courier New', Courier, monospace
+}
+
+.news {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: bisque;
+    margin: 15px;
+    padding: 20px;
+    border-radius: 45px;
+    font-size: 15px;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
+
+button {
+    background: linear-gradient(bisque, beige);
+}
+
+button {
+    border-radius: 25px;
+    font-family: Marker Felt, fantasy;
+    font-size: 25px;
+    border: 10px 0;
+    margin: 30px;
+    padding: 15px;
+
+}
+
+button:hover {
+    color: red;
+    box-shadow: 3px 3px 2px green;
+    transform: scale(1);
+    transition: transform 0.8s ease
+}
+
+button:active {
+    transform: scale(0.9);
+}
+
+.delta {
+    font-size: 0.9em;
+    color: #388e3c;
+    text-align: center;
+    margin-top: 8px;
+    font-style: italic;
+
+}
+
+header {
+    background-image: url(https://gemini.ua/wp-content/uploads/2021/02/132.jpg);
+    border-radius: 25px;
+}
+
+
+.main-jack ul {
+    list-style:none;
+    margin: none;
+    padding: none;
+    display:flex;
+    justify-content: center;
+    background-color: #6b4f2d;
+
+}
+
+.main-jack li {
+     margin: 0 15px;
+
+}
+
+.main-jack a {
+ 
+  text-decoration: none;  /* убираем подчёркивание */
+  color: white;           /* цвет текста */
+  font-weight: bold;
+  transition: color 0.3s
+}
+
+.main-jack:hover {
+    color:#ffd700;
+}
